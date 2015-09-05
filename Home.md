@@ -1,7 +1,9 @@
 # Словарик Pascal2FSharp
 _Перевод с Pascal на F# основных конструкций языка_
 
-_Вероятно это делалось не мной одним, но на поиски времени нет_
+_Disclaimer: Вероятно это делалось не мной одним, но на поиски времени нет_
+
+_Более подробную информацию смотрите в спецификации [F#](http://fsharp.org/specs/language-spec/3.0/FSharpSpec-3.0-final.pdf) и [Pascal](http://www.textfiles.com/bitsavers/pdf/univOfCalSanDiego/UCSD_PASCAL_II.0_Manual_Mar79.pdf)_
 
 ## Переменные
 _То что в языке Паскаль выглядит `var a: integer;`_
